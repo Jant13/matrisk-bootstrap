@@ -2,12 +2,12 @@
   "schema": "matrisk-bootstrap-manifest",
   "manifestVersion": 2,
   "bootstrapMode": "modular",
-  "generatedAt": "2026-11-01T03:10:03Z",
+  "generatedAt": "2026-12-01T03:10:03Z",
   "sourceBackupCreatedAt": "2026-03-19T11:10:46.562Z",
   "sourceOfTruth": "backup-json",
   "overall": {
     "dateMin": "1996-01-01",
-    "dateMax": "2026-10-31",
+    "dateMax": "2026-11-30",
     "games": [
       "bonoloto",
       "primitiva",
@@ -16,64 +16,64 @@
       "eurojackpot",
       "eurodreams"
     ],
-    "drawsTotal": 15657
+    "drawsTotal": 15730
   },
   "games": {
     "bonoloto": {
-      "draws": 7799,
+      "draws": 7829,
       "dateMin": "1996-01-01",
-      "dateMax": "2026-10-31",
-      "matrixDraws": 7799,
+      "dateMax": "2026-11-30",
+      "matrixDraws": 7829,
       "oracleCounts": 49,
       "metaEntries": 8,
       "path": "bootstrap/bonoloto.json.gz",
       "altPath": "bootstrap/bonoloto.json"
     },
     "primitiva": {
-      "draws": 3425,
+      "draws": 3438,
       "dateMin": "1996-01-04",
-      "dateMax": "2026-10-31",
-      "matrixDraws": 3425,
+      "dateMax": "2026-11-30",
+      "matrixDraws": 3438,
       "oracleCounts": 49,
       "metaEntries": 8,
       "path": "bootstrap/primitiva.json.gz",
       "altPath": "bootstrap/primitiva.json"
     },
     "euromillones": {
-      "draws": 1991,
+      "draws": 1999,
       "dateMin": "2004-02-13",
-      "dateMax": "2026-10-30",
-      "matrixDraws": 1991,
+      "dateMax": "2026-11-27",
+      "matrixDraws": 1999,
       "oracleCounts": 50,
       "metaEntries": 8,
       "path": "bootstrap/euromillones.json.gz",
       "altPath": "bootstrap/euromillones.json"
     },
     "gordo": {
-      "draws": 1127,
+      "draws": 1132,
       "dateMin": "2005-01-09",
-      "dateMax": "2026-10-25",
-      "matrixDraws": 1127,
+      "dateMax": "2026-11-29",
+      "matrixDraws": 1132,
       "oracleCounts": 54,
       "metaEntries": 8,
       "path": "bootstrap/gordo.json.gz",
       "altPath": "bootstrap/gordo.json"
     },
     "eurojackpot": {
-      "draws": 1003,
+      "draws": 1011,
       "dateMin": "2012-03-23",
-      "dateMax": "2026-10-30",
-      "matrixDraws": 1003,
+      "dateMax": "2026-11-27",
+      "matrixDraws": 1011,
       "oracleCounts": 50,
       "metaEntries": 8,
       "path": "bootstrap/eurojackpot.json.gz",
       "altPath": "bootstrap/eurojackpot.json"
     },
     "eurodreams": {
-      "draws": 312,
+      "draws": 321,
       "dateMin": "2023-11-06",
-      "dateMax": "2026-10-29",
-      "matrixDraws": 312,
+      "dateMax": "2026-11-30",
+      "matrixDraws": 321,
       "oracleCounts": 40,
       "metaEntries": 8,
       "path": "bootstrap/eurodreams.json.gz",
@@ -93,17 +93,17 @@
         "historico": 3,
         "matrix": 8
       },
-      "bytesCompressed": 619177,
-      "bytesUncompressed": 10131963,
-      "sha256": "fd3fb861c2122b9f7fb95867baf7d6ae8651e44c0abcc79ac69756bd6b6d72ca",
-      "draws": 7799,
+      "bytesCompressed": 619970,
+      "bytesUncompressed": 10148749,
+      "sha256": "f8ec2e14a8175ecf54a22fdab996a2b301795514108ec90f5d48f5e3f11b354d",
+      "draws": 7829,
       "dateMin": "1996-01-01",
-      "dateMax": "2026-10-31",
+      "dateMax": "2026-11-30",
       "alt": {
         "path": "bootstrap/bonoloto.json",
         "format": "json",
-        "bytes": 10131963,
-        "sha256": "42decf104a73bc899276159b30b6004146cfdb6c820092864807c866efd0a0df"
+        "bytes": 10148749,
+        "sha256": "e73056c095f527067c101f3eb5fb835f9f804b21299b11478eee3f1a1a458c18"
       }
     },
     {
@@ -118,17 +118,17 @@
         "historico": 3,
         "matrix": 8
       },
-      "bytesCompressed": 286427,
-      "bytesUncompressed": 4599907,
-      "sha256": "96d9e0c765135c80fb53b051f10122321f290019d5d830fc923a6db31d235041",
-      "draws": 3425,
+      "bytesCompressed": 286844,
+      "bytesUncompressed": 4607197,
+      "sha256": "536f401093dd045a0e6d550c621870aa6b8fc4b04355103ba6da5bb7b78ebd87",
+      "draws": 3438,
       "dateMin": "1996-01-04",
-      "dateMax": "2026-10-31",
+      "dateMax": "2026-11-30",
       "alt": {
         "path": "bootstrap/primitiva.json",
         "format": "json",
-        "bytes": 4599907,
-        "sha256": "81b69162ca34d10b123b18683fdf8c66051f2cbebbdd6b42a2ff6d221e2e739b"
+        "bytes": 4607197,
+        "sha256": "086d762c7ca9c2760c768117c6d31b8e2727e10beaccb56e2ed29a6ee238be76"
       }
     },
     {
@@ -143,17 +143,17 @@
         "historico": 3,
         "matrix": 8
       },
-      "bytesCompressed": 151259,
-      "bytesUncompressed": 2641090,
-      "sha256": "69571f508cb806267b6b682d6d882358b0345891cee2f30dd57fe14443bbda89",
-      "draws": 1991,
+      "bytesCompressed": 151505,
+      "bytesUncompressed": 2645502,
+      "sha256": "43b134d98f4544ad5805aea2a1aa4889f27d9f7a21b247dfe91590eb119efa70",
+      "draws": 1999,
       "dateMin": "2004-02-13",
-      "dateMax": "2026-10-30",
+      "dateMax": "2026-11-27",
       "alt": {
         "path": "bootstrap/euromillones.json",
         "format": "json",
-        "bytes": 2641090,
-        "sha256": "6075dc068d659f8bd35fabca95c308b63d6fe00bdc8ad35e84cb3d9b94dbaa9c"
+        "bytes": 2645502,
+        "sha256": "d888a7a0b25183629a7e56aaf8dbaf6e927cc8fb1682932bba0f735b0c58414a"
       }
     },
     {
@@ -168,17 +168,17 @@
         "historico": 3,
         "matrix": 8
       },
-      "bytesCompressed": 90369,
-      "bytesUncompressed": 1453864,
-      "sha256": "85df4e53629797fae19721b0b7d1321673be277e18dcdbacb3dd3663f48787fe",
-      "draws": 1127,
+      "bytesCompressed": 90537,
+      "bytesUncompressed": 1456488,
+      "sha256": "ca30c78d286bb0e26547458c5f2ba05e2b7bb0c95e598e4c533e7c4efc1d59fd",
+      "draws": 1132,
       "dateMin": "2005-01-09",
-      "dateMax": "2026-10-25",
+      "dateMax": "2026-11-29",
       "alt": {
         "path": "bootstrap/gordo.json",
         "format": "json",
-        "bytes": 1453864,
-        "sha256": "8735be3799790e8f9178f90ea2011db2045fb7c34cf0b2795ddcea15e4b203d2"
+        "bytes": 1456488,
+        "sha256": "4fa64f62a5fb4f39c1df9618726ab391e53f7d1a28eb59580ed586a2cfd83b33"
       }
     },
     {
@@ -193,17 +193,17 @@
         "historico": 3,
         "matrix": 8
       },
-      "bytesCompressed": 78495,
-      "bytesUncompressed": 1327668,
-      "sha256": "e5a3c170bc4da506f190e2ee39ad31937e9af2413d0ec87195d0a12cd4fa4025",
-      "draws": 1003,
+      "bytesCompressed": 78708,
+      "bytesUncompressed": 1332058,
+      "sha256": "3485daeb43afac2bb02093492097cf4f9eb0249c74b5a0e1b7c24c05e27a7e94",
+      "draws": 1011,
       "dateMin": "2012-03-23",
-      "dateMax": "2026-10-30",
+      "dateMax": "2026-11-27",
       "alt": {
         "path": "bootstrap/eurojackpot.json",
         "format": "json",
-        "bytes": 1327668,
-        "sha256": "2c078d240058d4d5cd2cb2f1608f71ff7d7df84b20d225b84edc6e1d1639629f"
+        "bytes": 1332058,
+        "sha256": "20bca5fc935b7d280bb2b218f8206d38b4af86de1eeaa54102ebaed7a9352725"
       }
     },
     {
@@ -218,104 +218,25 @@
         "historico": 3,
         "matrix": 8
       },
-      "bytesCompressed": 27404,
-      "bytesUncompressed": 555845,
-      "sha256": "3d58b98fbbef22b3c172138aa62327cbda4cff578e47fc8cf7a933c8b43cfdab",
-      "draws": 312,
+      "bytesCompressed": 27657,
+      "bytesUncompressed": 560763,
+      "sha256": "f81352781996ca601e1fdd96514d5da01777ae45e0d5b7873417c98b309d720f",
+      "draws": 321,
       "dateMin": "2023-11-06",
-      "dateMax": "2026-10-29",
+      "dateMax": "2026-11-30",
       "alt": {
         "path": "bootstrap/eurodreams.json",
         "format": "json",
-        "bytes": 555845,
-        "sha256": "a28923c236227ebb3370d4e2884c433d75ff3dc1489026b9ca0562c776c52383"
+        "bytes": 560763,
+        "sha256": "ccf10cd38c173f180c7cc9908e127c650fedda44af9f7bbb68b9642b17629f98"
       }
     }
   ],
   "monthly": {
     "mode": "per-game-per-month",
-    "baseHistoricalDateMax": "2026-10-31",
+    "baseHistoricalDateMax": "2026-11-30",
     "combinedDateMax": "2026-11-30",
-    "drawsTotal": 73,
-    "files": [
-      {
-        "id": "bonoloto-2026-11",
-        "gameId": "bonoloto",
-        "month": "2026-11",
-        "path": "bootstrap-monthly/bonoloto/2026-11.json.gz",
-        "format": "gzip+json",
-        "schema": "matrisk-bootstrap-monthly",
-        "backupType": "matrisk_monthly_bootstrap",
-        "backupVersion": 1,
-        "draws": 30,
-        "dateMin": "2026-11-01",
-        "dateMax": "2026-11-30"
-      },
-      {
-        "id": "eurodreams-2026-11",
-        "gameId": "eurodreams",
-        "month": "2026-11",
-        "path": "bootstrap-monthly/eurodreams/2026-11.json.gz",
-        "format": "gzip+json",
-        "schema": "matrisk-bootstrap-monthly",
-        "backupType": "matrisk_monthly_bootstrap",
-        "backupVersion": 1,
-        "draws": 9,
-        "dateMin": "2026-11-02",
-        "dateMax": "2026-11-30"
-      },
-      {
-        "id": "eurojackpot-2026-11",
-        "gameId": "eurojackpot",
-        "month": "2026-11",
-        "path": "bootstrap-monthly/eurojackpot/2026-11.json.gz",
-        "format": "gzip+json",
-        "schema": "matrisk-bootstrap-monthly",
-        "backupType": "matrisk_monthly_bootstrap",
-        "backupVersion": 1,
-        "draws": 8,
-        "dateMin": "2026-11-03",
-        "dateMax": "2026-11-27"
-      },
-      {
-        "id": "euromillones-2026-11",
-        "gameId": "euromillones",
-        "month": "2026-11",
-        "path": "bootstrap-monthly/euromillones/2026-11.json.gz",
-        "format": "gzip+json",
-        "schema": "matrisk-bootstrap-monthly",
-        "backupType": "matrisk_monthly_bootstrap",
-        "backupVersion": 1,
-        "draws": 8,
-        "dateMin": "2026-11-03",
-        "dateMax": "2026-11-27"
-      },
-      {
-        "id": "gordo-2026-11",
-        "gameId": "gordo",
-        "month": "2026-11",
-        "path": "bootstrap-monthly/gordo/2026-11.json.gz",
-        "format": "gzip+json",
-        "schema": "matrisk-bootstrap-monthly",
-        "backupType": "matrisk_monthly_bootstrap",
-        "backupVersion": 1,
-        "draws": 5,
-        "dateMin": "2026-11-01",
-        "dateMax": "2026-11-29"
-      },
-      {
-        "id": "primitiva-2026-11",
-        "gameId": "primitiva",
-        "month": "2026-11",
-        "path": "bootstrap-monthly/primitiva/2026-11.json.gz",
-        "format": "gzip+json",
-        "schema": "matrisk-bootstrap-monthly",
-        "backupType": "matrisk_monthly_bootstrap",
-        "backupVersion": 1,
-        "draws": 13,
-        "dateMin": "2026-11-02",
-        "dateMax": "2026-11-30"
-      }
-    ]
+    "drawsTotal": 0,
+    "files": []
   }
 }
