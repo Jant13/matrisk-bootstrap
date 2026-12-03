@@ -1,0 +1,23 @@
+{
+  "schema": "matrisk-live-delta",
+  "gameId": "eurodreams",
+  "month": "2026-12",
+  "draws": [
+    {
+      "gameId": "eurodreams",
+      "date": "2026-12-03",
+      "main": [
+        13,
+        21,
+        26,
+        35,
+        37,
+        38
+      ],
+      "secondary": [
+        3
+      ],
+      "source": "selae-real-chrome"
+    }
+  ]
+}
