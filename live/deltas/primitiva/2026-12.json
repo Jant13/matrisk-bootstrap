@@ -1,0 +1,22 @@
+{
+  "schema": "matrisk-live-delta",
+  "gameId": "primitiva",
+  "month": "2026-12",
+  "draws": [
+    {
+      "gameId": "primitiva",
+      "date": "2026-12-03",
+      "main": [
+        7,
+        20,
+        28,
+        32,
+        41,
+        42
+      ],
+      "complementario": 22,
+      "reintegro": 1,
+      "source": "selae-real-chrome"
+    }
+  ]
+}
