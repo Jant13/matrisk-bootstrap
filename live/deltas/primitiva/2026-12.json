@@ -17,6 +17,21 @@
       "complementario": 22,
       "reintegro": 1,
       "source": "selae-real-chrome"
+    },
+    {
+      "gameId": "primitiva",
+      "date": "2026-12-05",
+      "main": [
+        10,
+        19,
+        20,
+        23,
+        34,
+        42
+      ],
+      "complementario": 2,
+      "reintegro": 5,
+      "source": "selae-real-chrome"
     }
   ]
 }
