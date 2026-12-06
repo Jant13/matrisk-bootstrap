@@ -1,0 +1,22 @@
+{
+  "schema": "matrisk-live-delta",
+  "gameId": "gordo",
+  "month": "2026-12",
+  "draws": [
+    {
+      "gameId": "gordo",
+      "date": "2026-12-06",
+      "main": [
+        2,
+        7,
+        15,
+        34,
+        42
+      ],
+      "secondary": [
+        5
+      ],
+      "source": "selae-real-chrome-detail"
+    }
+  ]
+}
