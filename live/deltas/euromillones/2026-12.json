@@ -34,6 +34,22 @@
         10
       ],
       "source": "selae-real-chrome"
+    },
+    {
+      "gameId": "euromillones",
+      "date": "2026-12-08",
+      "main": [
+        11,
+        22,
+        24,
+        26,
+        36
+      ],
+      "secondary": [
+        5,
+        8
+      ],
+      "source": "selae-real-chrome"
     }
   ]
 }
