@@ -236,7 +236,7 @@
     "mode": "per-game-per-month",
     "baseHistoricalDateMax": "2026-11-30",
     "combinedDateMax": "2026-12-08",
-    "drawsTotal": 19,
+    "drawsTotal": 20,
     "files": [
       {
         "id": "bonoloto-2026-12",
@@ -273,9 +273,9 @@
         "schema": "matrisk-bootstrap-monthly",
         "backupType": "matrisk_monthly_bootstrap",
         "backupVersion": 1,
-        "draws": 2,
+        "draws": 3,
         "dateMin": "2026-12-01",
-        "dateMax": "2026-12-04"
+        "dateMax": "2026-12-08"
       },
       {
         "id": "euromillones-2026-12",
