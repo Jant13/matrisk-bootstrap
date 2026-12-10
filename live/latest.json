@@ -1,6 +1,6 @@
 {
   "schema": "matrisk-official-sync-payload",
-  "generatedAt": "2026-12-10T02:32:29Z",
+  "generatedAt": "2026-12-10T20:32:33Z",
   "draws": [
     {
       "gameId": "bonoloto",
@@ -323,6 +323,22 @@
       ],
       "complementario": 33,
       "reintegro": 5,
+      "source": "selae-real-chrome"
+    },
+    {
+      "gameId": "eurodreams",
+      "date": "2026-12-10",
+      "main": [
+        10,
+        15,
+        21,
+        22,
+        36,
+        39
+      ],
+      "secondary": [
+        4
+      ],
       "source": "selae-real-chrome"
     }
   ]
