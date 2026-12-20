@@ -1,6 +1,6 @@
 {
   "schema": "matrisk-official-sync-payload",
-  "generatedAt": "2026-12-20T22:02:27Z",
+  "generatedAt": "2026-12-20T22:17:27Z",
   "draws": [
     {
       "gameId": "bonoloto",
@@ -723,6 +723,21 @@
       "complementario": 5,
       "reintegro": 4,
       "source": "selae-real-chrome"
+    },
+    {
+      "gameId": "gordo",
+      "date": "2026-12-20",
+      "main": [
+        19,
+        30,
+        35,
+        46,
+        51
+      ],
+      "secondary": [
+        5
+      ],
+      "source": "selae-real-chrome-detail"
     }
   ]
 }

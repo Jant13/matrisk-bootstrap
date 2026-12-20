@@ -32,6 +32,21 @@
         5
       ],
       "source": "selae-real-chrome-detail"
+    },
+    {
+      "gameId": "gordo",
+      "date": "2026-12-20",
+      "main": [
+        19,
+        30,
+        35,
+        46,
+        51
+      ],
+      "secondary": [
+        5
+      ],
+      "source": "selae-real-chrome-detail"
     }
   ]
 }
