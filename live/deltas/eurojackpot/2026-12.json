@@ -114,6 +114,22 @@
         12
       ],
       "source": "once-html-current"
+    },
+    {
+      "gameId": "eurojackpot",
+      "date": "2026-12-25",
+      "main": [
+        8,
+        29,
+        34,
+        44,
+        49
+      ],
+      "secondary": [
+        2,
+        6
+      ],
+      "source": "once-html-current"
     }
   ]
 }
