@@ -392,6 +392,21 @@
       "complementario": 5,
       "reintegro": 9,
       "source": "selae-real-chrome"
+    },
+    {
+      "gameId": "bonoloto",
+      "date": "2026-12-27",
+      "main": [
+        8,
+        11,
+        13,
+        22,
+        34,
+        37
+      ],
+      "complementario": 12,
+      "reintegro": 8,
+      "source": "selae-real-chrome"
     }
   ]
 }
