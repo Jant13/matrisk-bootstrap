@@ -114,6 +114,22 @@
         1
       ],
       "source": "selae-real-chrome"
+    },
+    {
+      "gameId": "eurodreams",
+      "date": "2026-12-28",
+      "main": [
+        14,
+        19,
+        21,
+        31,
+        32,
+        35
+      ],
+      "secondary": [
+        4
+      ],
+      "source": "selae-real-chrome"
     }
   ]
 }
