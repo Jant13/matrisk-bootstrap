@@ -1,6 +1,6 @@
 {
   "schema": "matrisk-official-sync-payload",
-  "generatedAt": "2026-12-29T22:47:29Z",
+  "generatedAt": "2026-12-29T23:02:29Z",
   "draws": [
     {
       "gameId": "bonoloto",
@@ -1060,6 +1060,22 @@
       "complementario": 43,
       "reintegro": 7,
       "source": "selae-real-chrome"
+    },
+    {
+      "gameId": "eurojackpot",
+      "date": "2026-12-29",
+      "main": [
+        6,
+        7,
+        21,
+        35,
+        47
+      ],
+      "secondary": [
+        4,
+        12
+      ],
+      "source": "once-html-current"
     },
     {
       "gameId": "euromillones",
