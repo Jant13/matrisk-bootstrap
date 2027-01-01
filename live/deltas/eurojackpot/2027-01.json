@@ -1,0 +1,23 @@
+{
+  "schema": "matrisk-live-delta",
+  "gameId": "eurojackpot",
+  "month": "2027-01",
+  "draws": [
+    {
+      "gameId": "eurojackpot",
+      "date": "2027-01-01",
+      "main": [
+        11,
+        20,
+        24,
+        40,
+        49
+      ],
+      "secondary": [
+        2,
+        10
+      ],
+      "source": "once-html-current"
+    }
+  ]
+}
