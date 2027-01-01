@@ -1,0 +1,22 @@
+{
+  "schema": "matrisk-live-delta",
+  "gameId": "bonoloto",
+  "month": "2027-01",
+  "draws": [
+    {
+      "gameId": "bonoloto",
+      "date": "2027-01-01",
+      "main": [
+        5,
+        8,
+        13,
+        36,
+        44,
+        48
+      ],
+      "complementario": 42,
+      "reintegro": 1,
+      "source": "selae-real-chrome"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "matrisk-live-delta",
+  "gameId": "euromillones",
+  "month": "2027-01",
+  "draws": [
+    {
+      "gameId": "euromillones",
+      "date": "2027-01-01",
+      "main": [
+        3,
+        33,
+        37,
+        39,
+        45
+      ],
+      "secondary": [
+        1,
+        8
+      ],
+      "source": "selae-real-chrome"
+    }
+  ]
+}

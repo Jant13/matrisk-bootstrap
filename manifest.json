@@ -235,8 +235,35 @@
   "monthly": {
     "mode": "per-game-per-month",
     "baseHistoricalDateMax": "2026-12-31",
-    "combinedDateMax": "2026-12-31",
-    "drawsTotal": 0,
-    "files": []
+    "combinedDateMax": "2027-01-01",
+    "drawsTotal": 2,
+    "files": [
+      {
+        "id": "bonoloto-2027-01",
+        "gameId": "bonoloto",
+        "month": "2027-01",
+        "path": "bootstrap-monthly/bonoloto/2027-01.json.gz",
+        "format": "gzip+json",
+        "schema": "matrisk-bootstrap-monthly",
+        "backupType": "matrisk_monthly_bootstrap",
+        "backupVersion": 1,
+        "draws": 1,
+        "dateMin": "2027-01-01",
+        "dateMax": "2027-01-01"
+      },
+      {
+        "id": "euromillones-2027-01",
+        "gameId": "euromillones",
+        "month": "2027-01",
+        "path": "bootstrap-monthly/euromillones/2027-01.json.gz",
+        "format": "gzip+json",
+        "schema": "matrisk-bootstrap-monthly",
+        "backupType": "matrisk_monthly_bootstrap",
+        "backupVersion": 1,
+        "draws": 1,
+        "dateMin": "2027-01-01",
+        "dateMax": "2027-01-01"
+      }
+    ]
   }
 }
